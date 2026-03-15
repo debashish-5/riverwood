@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riverwood | Modern AI Real Estate Experience</title>
+  <meta name="description" content="Riverwood modern green and white responsive website for AI voice agent challenge." />
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/">
+        <div class="brand-mark">R</div>
+        <span>Riverwood</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="/">Home</a>
+        <a href="/ai">AI Voice Agent</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow reveal">Modern Township • Smart CRM • AI Voice</div>
+          <h1 class="title reveal">RIVERWOOD <span class="accent">Builds</span> The Future</h1>
+          <p class="subtitle reveal">
+            A premium green-and-white digital experience for Riverwood Projects LLP — designed with smooth motion,
+            responsive layouts, hover depth, and a polished AI-first brand feel.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="/ai">Explore AI Voice Agent</a>
+            <a class="btn btn-secondary" href="/about">Know Riverwood</a>
+          </div>
+          <div class="hero-note reveal">
+            <div class="wave" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div>Designed for a high-impact demo, smooth scrolling, and recruiter-friendly presentation.</div>
+          </div>
+          <div class="pill-row reveal">
+            <span class="pill">Responsive</span>
+            <span class="pill">Modern UI</span>
+            <span class="pill">Scroll Reveal</span>
+            <span class="pill">Hover Motion</span>
+            <span class="pill">AI Ready</span>
+          </div>
+        </div>
+
+        <div class="visual-card reveal">
+          <div class="orb one"></div>
+          <div class="orb two"></div>
+          <div class="orb three"></div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="num">25</div>
+              <div class="lab">Acre township vision with premium plotted development.</div>
+            </div>
+            <div class="metric">
+              <div class="num">AI</div>
+              <div class="lab">Voice-driven customer engagement with conversational warmth.</div>
+            </div>
+            <div class="metric">
+              <div class="num">1000+</div>
+              <div class="lab">Applications show how strong execution can stand out.</div>
+            </div>
+            <div class="metric">
+              <div class="num">∞</div>
+              <div class="lab">Room for scalable systems, updates, and automation.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>What makes this site feel premium</h2>
+            <p>Big typography, clean spacing, soft glass cards, and subtle motion create a modern product-style landing page.</p>
+          </div>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="icon">01</div>
+            <h3>Hero impact</h3>
+            <p>Large bold branding with a green gradient accent gives the page a strong first impression.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">02</div>
+            <h3>Interactive motion</h3>
+            <p>Cards lift on hover, sections reveal on scroll, and the layout keeps the experience alive.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon">03</div>
+            <h3>Responsive by design</h3>
+            <p>The layout adapts cleanly for mobile, tablet, and desktop without losing elegance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cta reveal">
+        <div>
+          <h2>Navigation to essential pages</h2>
+          <p>Use the dedicated pages to present your Riverwood story, AI voice concept, and contact flow in a polished way.</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <a class="btn btn-primary" href="/ai">AI Voice</a>
+          <a class="btn btn-secondary" href="/about">About</a>
+          <a class="btn btn-secondary" href="/contact">Contact</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner small">
+      <div>© <span data-year></span> Riverwood. Crafted for the AI Voice Agent challenge.</div>
+      <div>Green • White • Motion • Premium</div>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

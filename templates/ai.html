@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riverwood AI Voice Agent</title>
+  <meta name="description" content="Riverwood AI voice agent demo page with modern interface." />
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/">
+        <div class="brand-mark">R</div>
+        <span>Riverwood</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a class="active" href="/ai">AI Voice Agent</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container grid-2" style="align-items:start">
+      <section class="card reveal hero-panel">
+        <div class="eyebrow" style="margin-bottom:14px">AI Voice Agent Flow</div>
+        <h1 style="margin:0 0 12px;font-size:clamp(2.2rem,4vw,4rem);line-height:1.05;letter-spacing:-.05em">
+          RIVERWOOD AI connects people with updates naturally.
+        </h1>
+        <p class="subtext" style="max-width:none;margin:0 0 18px">
+          This page shows the core demo experience: a warm call, contextual conversation, and a smooth voice-style interface.
+        </p>
+
+        <div class="timeline">
+          <div class="step">
+            <div class="dot"></div>
+            <div>
+              <strong>1. Greet naturally</strong>
+              <div class="small">“Hello, this is Riverwood calling with your latest construction update.”</div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="dot"></div>
+            <div>
+              <strong>2. Share progress</strong>
+              <div class="small">Roads, foundation work, milestones, and site visit reminders.</div>
+            </div>
+          </div>
+          <div class="step">
+            <div class="dot"></div>
+            <div>
+              <strong>3. Capture response</strong>
+              <div class="small">The system records what the customer says and keeps context.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions" style="margin-top:22px">
+          <a class="btn btn-primary" href="/contact">Request Demo Setup</a>
+          <a class="btn btn-secondary" href="/">Back Home</a>
+        </div>
+      </section>
+
+      <aside class="chat-shell reveal">
+        <div class="chat-top">
+          <div>
+            <strong>Riverwood AI</strong>
+            <div class="small">Voice + Text Prototype</div>
+          </div>
+          <div id="voiceOrb" class="voice-orb">
+            <span></span><span></span><span></span>
+          </div>
+
+        <div class="chat-body" id="chatBox">
+          <div class="bubble bot">
+            Good morning! This is Riverwood Estate. Your plot progress update is ready.
+          </div>
+          <div class="bubble user">Thanks, tell me the latest.</div>
+          <div class="bubble bot">
+            The internal road work is progressing well, and site preparation is moving ahead smoothly.
+          </div>
+          <div class="bubble user">Can I visit this weekend?</div>
+          <div class="bubble bot">
+            Yes, absolutely. I can connect you with the team and note your preferred time.
+          </div>
+
+          <div class="card voice-card">
+            <strong>Voice engine ready</strong>
+            <p class="small" style="margin-top:8px">
+              Hook this UI to Ollama + TTS to make the conversation speak out loud in your demo.
+            </p>
+          </div>
+        </div>
+
+        <div class="chat-inputs">
+          <input id="messageInput" class="input" type="text" placeholder="Ask Riverwood AI..." />
+          <button id="micBtn" class="btn btn-secondary" type="button">🎤 Speak</button>
+          <button id="resetBtn" class="btn btn-ghost" type="button">Reset</button>
+          <button id="sendBtn" class="btn btn-primary" type="button">Send</button>
+        </div>
+      </aside>
+    </div>
+
+    <section class="section">
+      <div class="container grid-3">
+        <article class="card reveal"><div class="icon">STT</div><h3>Speech to Text</h3><p>Accepts user voice and converts it into text for the model.</p></article>
+        <article class="card reveal"><div class="icon">LLM</div><h3>Context Brain</h3><p>Generates polite, useful, and personalized replies.</p></article>
+        <article class="card reveal"><div class="icon">TTS</div><h3>Text to Speech</h3><p>Speaks the response with a natural customer-friendly tone.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner small">
+      <div>AI Voice Agent page for the Riverwood challenge.</div>
+      <div>Built for conversation, warmth, and clarity.</div>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

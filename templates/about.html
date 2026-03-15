@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Riverwood</title>
+  <meta name="description" content="About Riverwood Projects LLP and the vision behind the brand." />
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="/">
+        <div class="brand-mark">R</div>
+        <span>Riverwood</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/ai">AI Voice Agent</a>
+        <a class="active" href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container grid-2" style="align-items:start">
+      <section class="card reveal">
+        <div class="eyebrow" style="margin-bottom:14px">About Riverwood</div>
+        <h1 style="margin:0 0 12px;font-size:clamp(2.2rem,4vw,4rem);line-height:1.05;letter-spacing:-.05em">A brand built on foundations and long-term trust.</h1>
+        <p class="subtitle" style="max-width:none;margin:0">Riverwood Projects LLP focuses on plotted townships and customer relationships. This page gives your demo a clean corporate story.</p>
+        <div class="pill-row">
+          <span class="pill">Trust</span>
+          <span class="pill">Growth</span>
+          <span class="pill">Customer Care</span>
+          <span class="pill">Modern Tech</span>
+        </div>
+      </section>
+
+      <section class="grid-2">
+        <article class="card reveal"><div class="icon">01</div><h3>Mission</h3><p>Use AI to make customer communication warm, timely, and useful.</p></article>
+        <article class="card reveal"><div class="icon">02</div><h3>Vision</h3><p>Build a smarter CRM ecosystem where voice automation feels human.</p></article>
+        <article class="card reveal"><div class="icon">03</div><h3>Experience</h3><p>A premium website should reflect the same care as the business itself.</p></article>
+        <article class="card reveal"><div class="icon">04</div><h3>Future</h3><p>Scalable tools for site updates, reminders, lead nurturing, and support.</p></article>
+      </section>
+    </div>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card reveal">
+          <h2 style="margin-top:0">Why this design works</h2>
+          <p>Green and white instantly feel fresh, trustworthy, and premium. Large headings make the brand memorable in a Loom recording.</p>
+        </div>
+        <div class="card reveal">
+          <h2 style="margin-top:0">Essential page idea</h2>
+          <p>This page is the corporate story page. It helps the project feel complete instead of only being a demo of the AI voice agent.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner small">
+      <div>About Riverwood and the AI vision.</div>
+      <div>Modern business storytelling.</div>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
